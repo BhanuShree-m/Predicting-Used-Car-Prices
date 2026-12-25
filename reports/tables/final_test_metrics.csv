@@ -1,0 +1,2 @@
+MAE_INR,RMSE_INR,R2,MAPE_percent,Selected_model,Test_rows,Random_state,Split
+144969.14200834598,233147.3923375564,0.7399489279828722,18.88092055693802,ExtraTrees,160,42,70/15/15; selected on validation; refit on train+validation

@@ -1,0 +1,10 @@
+{
+  "MAE_INR": 144969.14200834598,
+  "RMSE_INR": 233147.3923375564,
+  "R2": 0.7399489279828722,
+  "MAPE_percent": 18.88092055693802,
+  "Selected_model": "ExtraTrees",
+  "Test_rows": 160,
+  "Random_state": 42,
+  "Split": "70/15/15; selected on validation; refit on train+validation"
+}
